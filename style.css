@@ -1,3 +1,7 @@
+* {
+    margin: 0;
+}
+
 a {
     color: black;
     text-decoration: none;
@@ -25,15 +29,24 @@ p, li {
     color: #f9f8ff;
 }
 
-.bandeau {
+header, footer {
     background-color: white;
     color: #242424;
+    padding: 20px, 50x, 20px, 50px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
 }
 
 .bandeau2 {
     color: white;
     background: linear-gradient(90deg, rgba(142, 134, 181, 1) 0%, rgba(172, 174, 237, 1) 100%);
     border-radius: 50px;
+    padding: 20px, 30px;
+    display: inline-block;
 }
 
 body {
@@ -42,9 +55,10 @@ body {
     font-family: "Manrope", sans-serif;
 }
 
-.texte {
+.intro {
     border-right: 1px #8e86b5 solid;
     border-bottom: 1px #8e86b5 solid;
+    padding: 50px;
 }
 
 a:hover {
@@ -56,6 +70,130 @@ a:hover {
     background: linear-gradient(90deg, rgba(105, 100, 132, 1) 0%, rgba(135, 136, 186, 1) 100%);
 }
 
-.bandeau img:hover, .bandeau2 img:hover {
+header img:hover, footer img:hover, .bandeau2 img:hover {
     opacity: 0.5;
+}
+
+section {
+    padding: 80px;
+}
+
+.centrer {
+    width: 50%;
+    margin: auto;
+}
+
+h2 {
+    color: #f9f8ff;
+}
+
+.intro h2 {
+    margin-top: 30px;
+}
+
+.intro ul {
+    margin-top: 30px;
+}
+
+nav, footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    margin-right: 30px;
+}
+
+.presente {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.presente div {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.projets {
+    background-color: #727175;
+}
+
+.projets h2 {
+    text-align: center;
+    color: #242424;
+    padding-bottom: 80px;
+}
+
+.projets div {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.img-grid {
+    background-color: #A5B4FC;
+}
+
+.img-grid h2 {
+    color: #242424;
+    margin-bottom: 80px;
+    font-size: 2em;
+}
+
+.grid-paysage {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 300px 300px 300px;
+}
+
+.grid-portrait {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 300px 300px;
+}
+
+.grid-portrait img, .grid-paysage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+    border-radius: 25px;
+}
+
+.grid-portrait img:hover, .grid-paysage img:hover {
+    box-shadow: 10px 10px 6px rgba(0, 0, 0, 0.5);
+    opacity: 70%;
+}
+
+.lien-photo {
+    position: relative;
+}
+
+.photo-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: none;
+    border-radius: 25px;
+    color: white;
+}
+
+.lien-photo:hover .photo-hover {
+    display: flex;
 }
